@@ -1,5 +1,7 @@
 # archguard
 
+[![CI](https://github.com/davidpluharik-wq/archguard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/davidpluharik-wq/archguard/actions/workflows/ci.yml)
+
 Audit tar and zip archives offline before you extract them: flag path traversal, absolute
 paths, symlink and hardlink escapes, setuid/setgid bits, duplicate entries, encryption,
 unsupported entries and zip-bomb style limits. Python 3.9+, zero runtime dependencies
